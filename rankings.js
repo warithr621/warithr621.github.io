@@ -86,11 +86,11 @@ const IVE_ALBUM_HUES = {
 
 const IZNA_SONGS = [
 	["R.I.P.", "SET THE TEMPO"],
-	["Love All", "Love All (single)"],
-	["LEAN ON ME", "SET THE TEMPO"],
 	["ROCK, PAPER, SCISSORS", "SET THE TEMPO"],
+	["LEAN ON ME", "SET THE TEMPO"],
 	["FAKE IT", "N/a"],
 	["In The Rain (빗속에서)", "Not Just Pretty"],
+	["Love All", "Love All (single)"],
 	["HEADACHE", "HANDLE WITH CARE"],
 	["Racecar", "Not Just Pretty"],
 	["TIMEBOMB", "N/a"],
