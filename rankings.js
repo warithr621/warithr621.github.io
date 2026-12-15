@@ -10,6 +10,7 @@ const IVE_SONGS = [
 	["NOT YOUR GIRL", "I've IVE"],
 	["Hot Coffee", "REVIVE+"],
 	["BANG BANG", "REVIVE+"],
+	["Renegade", "Renegade (single)"],
 	["Be Alright", "Be Alright"],
 	["Lips", "I've IVE"],
 	["Odd (Gaeul solo)", "REVIVE+"],
@@ -72,7 +73,7 @@ const IVE_SONGS = [
 	["CRUSH", "ALIVE"],
 	["Glow Motion", "Looks Can Kill"],
 ];
-const IVE_TIERS = [3, 7, 10, 10, 10, 10, 10, 12];
+const IVE_TIERS = [3, 7, 10, 10, 10, 10, 10, 13];
 const IVE_ALBUM_HUES = {
 	"I've IVE": 0,
 	"REVIVE+": 30,
