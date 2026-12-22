@@ -23,13 +23,14 @@ const ROWS = [
 		["M 343L", "Applied Number Theory", 2],
 		["M 365C", "Real Analysis I", 2],
 		["M 362M", "Stochastic Processes", 3],
-		["M 375T", "Geometric Foundations of ML", 4],
+		["🦗🦗", "", 4],
 	]],
 	["other", 120, [
 		["INB 321G", "Comp. Biology FRI", 0],
 		["I 320", "Cybsec. Practicum", 1],
 		["I 320", "Cybsec. Practicum", 2],
 		["PHY 329", "Intro to Comp. Physics", 3],
+		["AST 353", "Astrophysics", 4],
 		["LIN 350C", "Language and the Brain", 4],
 	]],
 ];
